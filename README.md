@@ -3,20 +3,28 @@
 </h1>
 
 <h3 id="header" align="center">
-I am an application, game, and web services developer. 
+I am an application, web services and game developer. 
   
-I combine technical skills and creativity to develop projects that will be helpful and user-friendly.
+I combine technical skills and creativity to develop projects that gonna be helpful and user-friendly.
 </h3>
 
 <br>
 
-<h4 id="header">What am I doing:</h4>
+<h3 id="header" align="center">My areas of specialization</h3>
 
+<h4>Frontend Development:</h4>
 <ul>
-  <li>Writing cross-platform applications on .NET;</li>
-  <li>Creating Telegram bots in C# using the Telegram.Bot library;.</li>
-  <li>Working with HTML, CSS, JavaScript and React;.</li>
-  <li>Developing 2D games on Godot (using C#).</li>
+  <li>Developing web applications in React using JavaScript and TypeScript</li>
+  <li>Creating user interfaces using HTML and CSS</li>
+  <li>Implementing component logic, working with React Hooks, and managing state via Redux Toolkit</li>
+</ul>
+
+<h4>C#/.NET Development:</h4>
+<ul>
+  <li>Development of .NET desktop applications using WPF, Avalonia, and WindowsForms</li>
+  <li>Creating API and backend using ASP.NET</li>
+  <li>Creating Telegram bots in C# using the Telegram.Bot library</li>
+  <li>Development 2D games on Godot</li>
 </ul>
 
 <br>
@@ -26,20 +34,24 @@ I combine technical skills and creativity to develop projects that will be helpf
   
   <h4>Languages:</h4>
   
-  ![C#](https://img.shields.io/badge/C%23-purple?style=for-the-badge)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-grey?style=for-the-badge&logo=javascript)
-  ![HTML5](https://img.shields.io/badge/HTML-orangered?style=for-the-badge&logo=htmx)
-  ![CSS](https://img.shields.io/badge/CSS-grey?style=for-the-badge&logo=css)
+  ![Static Badge](https://img.shields.io/badge/C%23-violet?style=for-the-badge)
+  ![Static Badge](https://img.shields.io/badge/JavaScript-grey?style=for-the-badge&logo=JavaScript)
+  ![Static Badge](https://img.shields.io/badge/TypeScript-grey?style=for-the-badge&logo=TypeScript)
+  ![Static Badge](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=HTML5&logoColor=white)
+  ![Static Badge](https://img.shields.io/badge/CSS3-purple?style=for-the-badge&logo=CSS&logoColor=white)
   ![Static Badge](https://img.shields.io/badge/MySQL-lightblue?style=for-the-badge)
-  ![Static Badge](https://img.shields.io/badge/SQL_Server-blue?style=for-the-badge)
+  ![Static Badge](https://img.shields.io/badge/MS_SQL_Server-darkslategrey?style=for-the-badge)
+  
   <h4>Frameworks and engines:</h4>
-
+  
   ![MAUI](https://img.shields.io/badge/MAUI-purple?style=for-the-badge&logo=dotnet)
   ![WPF](https://img.shields.io/badge/WPF-purple?style=for-the-badge&logo=dotnet)
   ![Avalonia](https://img.shields.io/badge/Avalonia-purple?style=for-the-badge&logo=dotnet)
+  ![React](https://img.shields.io/badge/React-gray?style=for-the-badge&logo=react)
+  ![Static Badge](https://img.shields.io/badge/Redux-darkcyan?style=for-the-badge&logo=Redux)
+  ![Static Badge](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=Node.js&logoColor=white)
   ![jQuery](https://img.shields.io/badge/jQuery-orange?style=for-the-badge&logo=jquery)
   ![Godot](https://img.shields.io/badge/Godot%20Engine%204-blue?style=for-the-badge&logo=godotengine&labelColor=white)
-  ![React](https://img.shields.io/badge/React-gray?style=for-the-badge&logo=react)
   
   <h4>Tools:</h4>
   
@@ -48,4 +60,5 @@ I combine technical skills and creativity to develop projects that will be helpf
   ![Static Badge](https://img.shields.io/badge/visual%20studio-pink?style=for-the-badge)
   ![Static Badge](https://img.shields.io/badge/visual%20studio%20code-blue?style=for-the-badge)
   ![Static Badge](https://img.shields.io/badge/Rider-black?style=for-the-badge&logo=rider&logoColor=yellow)
+  ![Static Badge](https://img.shields.io/badge/npm-red?style=for-the-badge&logo=npm&logoColor=white)
 </div>
