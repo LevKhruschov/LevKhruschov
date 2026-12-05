@@ -34,23 +34,28 @@ I combine technical skills and creativity to develop projects that gonna be help
   
   <h4>Languages:</h4>
   
-  ![Static Badge](https://img.shields.io/badge/C%23-violet?style=for-the-badge)
   ![Static Badge](https://img.shields.io/badge/JavaScript-grey?style=for-the-badge&logo=JavaScript)
   ![Static Badge](https://img.shields.io/badge/TypeScript-grey?style=for-the-badge&logo=TypeScript)
   ![Static Badge](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=HTML5&logoColor=white)
   ![Static Badge](https://img.shields.io/badge/CSS3-purple?style=for-the-badge&logo=CSS&logoColor=white)
+  <br>
   ![Static Badge](https://img.shields.io/badge/MySQL-lightblue?style=for-the-badge)
   ![Static Badge](https://img.shields.io/badge/MS_SQL_Server-darkslategrey?style=for-the-badge)
+  <br>
+  ![Static Badge](https://img.shields.io/badge/C%23-violet?style=for-the-badge)
   
   <h4>Frameworks and engines:</h4>
   
   ![MAUI](https://img.shields.io/badge/MAUI-purple?style=for-the-badge&logo=dotnet)
+  ![WinForms](https://img.shields.io/badge/WinForms-purple?style=for-the-badge&logo=dotnet)
   ![WPF](https://img.shields.io/badge/WPF-purple?style=for-the-badge&logo=dotnet)
   ![Avalonia](https://img.shields.io/badge/Avalonia-purple?style=for-the-badge&logo=dotnet)
+  <br>
   ![React](https://img.shields.io/badge/React-gray?style=for-the-badge&logo=react)
   ![Static Badge](https://img.shields.io/badge/Redux-darkcyan?style=for-the-badge&logo=Redux)
   ![Static Badge](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=Node.js&logoColor=white)
   ![jQuery](https://img.shields.io/badge/jQuery-orange?style=for-the-badge&logo=jquery)
+  <br>
   ![Godot](https://img.shields.io/badge/Godot%20Engine%204-blue?style=for-the-badge&logo=godotengine&labelColor=white)
   
   <h4>Tools:</h4>
